@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Brainiac-sama" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="main-div">
+      <h1>Password Generator</h1>
+      <div class="sub-main">
+        <div class="generate-screen">
+          <span class="generated" id="generated"></span>
+          <span>
+            <i
+              class="fa-solid fa-copy copy-btn"
+              id="copy"
+              title="Copy to clipboard"
+            ></i>
+          </span>
+        </div>
+        <form class="form" id="form">
+          <div class="form-div">
+            <p>
+              <label for="range"
+                >Password <br />
+                Length</label
+              >
+              <input
+                type="range"
+                id="range"
+                class="range"
+                min="6"
+                max="24"
+                value="12"
+              />
+              <span id="counter"></span>
+            </p>
+            <p>
+              <label for="upper">Include Uppercase</label>
+              <input
+                type="checkbox"
+                id="upper"
+                class="checkbox"
+                name="checkbox"
+                value="upper"
+                checked
+              />
+            </p>
+            <p>
+              <label for="lower">Include Lowercase</label>
+              <input
+                type="checkbox"
+                id="lower"
+                class="checkbox"
+                name="checkbox"
+                value="lower"
+                checked
+              />
+            </p>
+            <p>
+              <label for="numbers">Include Numbers</label>
+              <input
+                type="checkbox"
+                id="numbers"
+                class="checkbox"
+                name="checkbox"
+                value="numbers"
+                checked
+              />
+            </p>
+            <p>
+              <label for="symbols">Include Symbols</label>
+              <input
+                type="checkbox"
+                id="symbols"
+                class="checkbox"
+                name="checkbox"
+                value="symbols"
+                checked
+              />
+            </p>
+          </div>
+          <button id="generate-btn" type="button">
+            <i class="fa fa-key"></i> &nbsp; Generate Button
+          </button>
+        </form>
+        <div class="pwd-strength" id="pwd-strength">
+          <div class="strength-content">
+            <span>Password Strength:</span>
+            <span id="strong">Strong</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
