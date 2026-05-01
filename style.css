@@ -80,6 +80,9 @@ h1::after {
   color: var(--dark-color);
   font-weight: 600;
   font-size: 1.2rem;
+  width: 90%;
+  /* border: solid; */
+  overflow-x: scroll;
 }
 
 .form {
@@ -270,5 +273,10 @@ input[type="checkbox"]:checked::after {
 @media (max-width: 768px) {
   .main-div {
     width: 90%;
+  }
+}
+@media (max-width: 370px) {
+  .main-div {
+    width: 95%;
   }
 }
